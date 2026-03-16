@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fabric-mcp"
+version = "0.1.0"
+description = "A natural language interface to Microsoft Fabric GraphQL endpoint using MCP"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "fastmcp",
+    "requests",
+    "azure-identity",
+    "pandas",
+    "gql[requests]",
+    "openpyxl",
+    "matplotlib",
+    "tabulate"
+]
+
+[project.scripts]
+fabric-mcp = "fabric_mcp.server:mcp.run"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fabric_mcp*"]

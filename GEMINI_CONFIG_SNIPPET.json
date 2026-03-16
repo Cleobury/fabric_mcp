@@ -1,0 +1,16 @@
+{
+  "mcpServers": [
+    {
+      "id": "fabric-graphql",
+      "command": "C:\\Python314\\python.exe",
+      "args": [
+        "-m",
+        "fabric_mcp.server"
+      ],
+      "env": {
+        "FABRIC_GRAPHQL_ENDPOINT": "REPLACE_WITH_YOUR_ENDPOINT_URL",
+        "FABRIC_TOKEN": "REPLACE_WITH_YOUR_TOKEN_OR_REMOVE_IF_USING_AZURE_AUTH"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+fastmcp
+requests
+azure-identity
+pandas
+gql[requests]
+openpyxl
+matplotlib
+tabulate
